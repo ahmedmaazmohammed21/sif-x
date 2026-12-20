@@ -1,0 +1,6 @@
+{
+  "name": "SIF-X — Safety Intelligence Platform",
+  "description": "AI-powered enterprise industrial safety intelligence platform for Serious Injury and Fatality (SIF) precursor detection, barrier failure tracking, and intervention prioritization.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
